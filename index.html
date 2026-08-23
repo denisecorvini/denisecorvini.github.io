@@ -20,7 +20,15 @@
   a:hover { color: var(--color-accent-700); }
   ::selection { background: var(--color-accent-200); }
 
-  html { scroll-padding-top: 56px; }
+  html {
+    scroll-padding-top: 56px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
 
   .site-header {
     display: flex;
@@ -53,20 +61,26 @@
   }
   .portfolio-grid {
     column-gap: 2px;
+    contain: layout style;
   }
   .project-card {
     break-inside: avoid;
     margin-bottom: 2px;
     background: var(--color-bg);
     overflow: hidden;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 360px;
+    contain: layout style paint;
   }
   .project-media {
     position: relative;
     overflow: hidden;
     background: var(--color-neutral-200);
+    contain: strict;
   }
   .project-media img {
     transition: transform 380ms ease;
+    transform: translateZ(0);
   }
   .project-tags {
     position: absolute;
@@ -78,9 +92,7 @@
     max-width: calc(100% - 28px);
     padding: 7px 9px;
     border-radius: 6px;
-    background: color-mix(in srgb, var(--color-text) 38%, transparent);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
+    background: color-mix(in srgb, var(--color-text) 52%, transparent);
     color: color-mix(in srgb, var(--color-bg) 94%, transparent);
     font-size: 10px;
     line-height: 1.45;
@@ -98,7 +110,10 @@
     transition: transform 260ms ease;
   }
   .project-card:hover .project-media img {
-    transform: scale(1.025);
+    transform: translateZ(0) scale(1.025);
+  }
+  .site-header {
+    contain: layout style;
   }
   .project-card:hover .project-client {
     color: var(--color-accent-700) !important;
@@ -262,7 +277,7 @@
         <article class="project-card">
           <div class="project-media" style="aspect-ratio:{{ p.ratio }}">
             <p style="position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 45%, transparent)">{{ p.photoHint }}</p>
-            <img src="{{ p.photo }}" alt="{{ p.alt }}" loading="lazy" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            <img src="{{ p.photo }}" alt="{{ p.alt }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
             <p class="project-tags" style="margin:0;display:{{ keywordsDisplay }}">{{ p.keywordLine }}</p>
           </div>
           <div class="project-info">
@@ -313,7 +328,7 @@ const PROJECTS = [
   {
     "slot": "project-01",
     "photo": "photos/project-01.jpg",
-    "shape": "portrait",
+    "shape": "4 / 5",
     "title": "Run House Barcelona",
     "client": "PUMA",
     "category": "Brand Activation",
@@ -437,6 +452,8 @@ class Component extends DCLogic {
       photo: p.photo || 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
       photoHint: 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
       alt: [p.title, p.client].filter(Boolean).join(' — ') + ' · ' + (p.keywords || []).join(', '),
+      loading: i === 0 ? 'eager' : 'lazy',
+      fetchPriority: i === 0 ? 'high' : 'auto',
       onLoad: e => { e.currentTarget.style.opacity = '1'; },
       onError: e => { e.currentTarget.style.opacity = '0'; }
     }));
