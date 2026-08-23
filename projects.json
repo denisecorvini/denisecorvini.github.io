@@ -1,0 +1,105 @@
+{
+  "_readme": [
+    "EDIT THIS FILE to change the portfolio. One object per project.",
+    "photo  : path of the image inside the photos/ folder, e.g. \"photos/project-01.jpg\". This is the ONLY way images are set — upload the file to photos/ with that exact name.",
+    "slot   : internal id of the tile (also the default file name if photo is empty).",
+    "shape  : landscape (4:3) | portrait (3:4) | wide (16:9) | square (1:1), or a raw ratio like \"5 / 7\". Use the one that matches the photo so it is not cropped.",
+    "title  : project name shown centred on hover.",
+    "client : client name shown above the title on hover.",
+    "category: filter group (e.g. Brand Activation, Events, Influencer). One per project.",
+    "keywords: SEO keywords, also the small line under the title on hover and the image alt text."
+  ],
+  "projects": [
+    {
+      "slot": "project-01",
+      "photo": "photos/project-01.jpg",
+      "shape": "portrait",
+      "title": "Launch Pop-up Store",
+      "client": "Client Pumardo",
+      "category": "Brand Activation",
+      "keywords": [
+        "pop-up store",
+        "experiential retail",
+        "product launch"
+      ]
+    },
+    {
+      "slot": "project-02",
+      "photo": "photos/project-02.jpg",
+      "shape": "landscape",
+      "title": "Festival Brand Activation",
+      "client": "Client 02",
+      "category": "Brand Activation",
+      "keywords": [
+        "brand activation",
+        "festival",
+        "sampling"
+      ]
+    },
+    {
+      "slot": "project-03",
+      "photo": "photos/project-03.jpg",
+      "shape": "landscape",
+      "title": "Omnichannel 360 Campaign",
+      "client": "Client 03",
+      "category": "Campaigns",
+      "keywords": [
+        "360 campaign",
+        "omnichannel",
+        "brand strategy"
+      ]
+    },
+    {
+      "slot": "project-04",
+      "photo": "photos/project-04.jpg",
+      "shape": "portrait",
+      "title": "Influencer Marketing Programme",
+      "client": "Client 04",
+      "category": "Influencer",
+      "keywords": [
+        "influencer marketing",
+        "content creators",
+        "PR"
+      ]
+    },
+    {
+      "slot": "project-05",
+      "photo": "photos/project-05.jpg",
+      "shape": "wide",
+      "title": "Corporate Event End-to-End",
+      "client": "Client 05",
+      "category": "Events",
+      "keywords": [
+        "events management",
+        "corporate event",
+        "production"
+      ]
+    },
+    {
+      "slot": "project-06",
+      "photo": "photos/project-06.jpg",
+      "shape": "square",
+      "title": "Sports Sponsorship",
+      "client": "Client 06",
+      "category": "Sponsorship",
+      "keywords": [
+        "sponsorship",
+        "sports marketing",
+        "brand activation"
+      ]
+    },
+    {
+      "slot": "project-07",
+      "photo": "photos/project-07.jpg",
+      "shape": "square",
+      "title": "Sports Sponsorship",
+      "client": "Client 07",
+      "category": "Sponsorship",
+      "keywords": [
+        "sponsorship",
+        "sports marketing",
+        "brand activation"
+      ]
+    }
+  ]
+}

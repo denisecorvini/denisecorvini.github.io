@@ -1,474 +1,459 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="theme-color" content="#ffffff">
-    <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900"
-      rel="stylesheet"
-    />
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Denise Corvini — Brand Activation Manager | Portfolio</title>
+<meta name="description" content="Portfolio de Denise Corvini, Brand Activation Manager: activaciones de marca, eventos experienciales, retail marketing, sampling, patrocinios y campañas 360.">
+<link rel="icon" href="logo/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="logo/logo.png">
+<link rel="stylesheet" href="_ds/modernist-a2c1662d-119f-4aab-b8db-374dc58dff87/styles.css">
+<script src="_ds/modernist-a2c1662d-119f-4aab-b8db-374dc58dff87/_ds_bundle.js"></script>
+<style>
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-body), Archivo, sans-serif; }
+  a { color: var(--color-text); text-decoration: none; }
+  a:hover { color: var(--color-accent-700); }
+  ::selection { background: var(--color-accent-200); }
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@600&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-    <title>CORVI</title>
+  html { scroll-padding-top: 56px; }
 
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .site-logo {
+    display: block;
+    height: 28px;
+    width: auto;
+  }
 
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" href="assets/css/fontawesome.css" />
-    <link rel="stylesheet" href="assets/css/templatemo-eduwell-style.css" />
-    <link rel="stylesheet" href="assets/css/owl.css" />
-    <link rel="stylesheet" href="assets/css/lightbox.css" />
-    <!--
+  .hero-intro {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .hero-experience {
+    margin: 14px 0 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.55;
+    color: var(--color-neutral-700);
+    text-wrap: pretty;
+  }
+  .portfolio-grid {
+    column-gap: 2px;
+  }
+  .project-card {
+    break-inside: avoid;
+    margin-bottom: 2px;
+    background: var(--color-bg);
+    overflow: hidden;
+  }
+  .project-media {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-neutral-200);
+  }
+  .project-media img {
+    transition: transform 380ms ease;
+  }
+  .project-tags {
+    position: absolute;
+    z-index: 2;
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    width: fit-content;
+    max-width: calc(100% - 28px);
+    padding: 7px 9px;
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--color-text) 38%, transparent);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    color: color-mix(in srgb, var(--color-bg) 94%, transparent);
+    font-size: 10px;
+    line-height: 1.45;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .project-info {
+    padding: 18px 20px 22px;
+    border-top: 2px solid var(--color-divider);
+  }
+  .project-client {
+    transition: color 260ms ease;
+  }
+  .project-title {
+    transition: transform 260ms ease;
+  }
+  .project-card:hover .project-media img {
+    transform: scale(1.025);
+  }
+  .project-card:hover .project-client {
+    color: var(--color-accent-700) !important;
+  }
+  .project-card:hover .project-title {
+    transform: translateX(4px);
+  }
 
-TemplateMo 573 EduWell
+  .portfolio-heading {
+    flex-wrap: wrap;
+    align-items: baseline;
+  }
+  .portfolio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 20px;
+    align-items: center;
+  }
+  .portfolio-filters-mark {
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-neutral-500);
+    line-height: 0;
+  }
+  .portfolio-filters-mark svg {
+    width: 13px;
+    height: 13px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.75;
+    stroke-linecap: square;
+  }
+  .portfolio-filter {
+    margin: 0;
+    padding: 0 0 2px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: none;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-neutral-600);
+    cursor: pointer;
+    transition: color 180ms ease, border-color 180ms ease;
+  }
+  .portfolio-filter:hover {
+    color: var(--color-text);
+  }
+  .portfolio-filter.is-active {
+    color: var(--color-text);
+    border-bottom-color: var(--color-accent);
+  }
+  .portfolio-filter:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  .portfolio-empty {
+    padding: 48px 32px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--color-neutral-700);
+    text-align: center;
+  }
 
-https://templatemo.com/tm-573-eduwell
+  @media (max-width: 768px) {
+    html { scroll-padding-top: 48px; }
+    .site-header { padding: 12px 20px !important; }
+    .site-logo { height: 20px; }
+    .site-nav { gap: 16px !important; font-size: 10px !important; }
+    .hero-section { padding: 32px 20px 28px !important; }
+    .hero-grid {
+      grid-template-columns: 1fr !important;
+      gap: 20px !important;
+      align-items: start !important;
+    }
+    .hero-intro { font-size: 14px; line-height: 1.55; }
+    .hero-experience {
+      margin-top: 12px;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .hero-tagline { padding-bottom: 0 !important; }
+    .portfolio-grid { column-count: 1 !important; }
+    .portfolio-heading { padding: 18px 20px !important; }
+    .portfolio-filters { gap: 12px 16px; width: 100%; }
+    .portfolio-filter { font-size: 10px; }
+    .portfolio-empty { padding: 40px 20px; }
+    .project-info { padding: 16px 20px 20px; }
+    .project-tags {
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      max-width: calc(100% - 24px);
+    }
+    .site-footer {
+      padding: 32px 20px 48px !important;
+      gap: 28px !important;
+      grid-template-columns: 1fr !important;
+    }
+    .site-footer a[href^="mailto"] {
+      font-size: clamp(18px, 5vw, 24px) !important;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .project-media img,
+    .project-client,
+    .project-title {
+      transition: none;
+    }
+  }
+</style>
+</helmet>
 
--->
-  </head>
+<div style="min-height:100vh;background:var(--color-bg);font-family:Archivo, sans-serif">
 
-  <body>
-    <a href="https://api.whatsapp.com/send?phone=34667434727" class="float" target="_blank">
-      <i class="fa fa-whatsapp my-float"></i>
+  <header class="site-header" style="padding:20px 32px;border-bottom:2px solid var(--color-divider);position:sticky;top:0;background:var(--color-bg);z-index:20">
+    <a href="#" aria-label="Denise Corvini — inicio">
+      <img class="site-logo" src="logo/logo.png" alt="Corvi">
     </a>
-    <!-- ***** Header Area Start ***** -->
-    <header class="header-area header-sticky">
-   
+    <nav class="site-nav" style="display:flex;align-items:baseline;gap:28px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase">
+      <a href="#portfolio" style="border-bottom:2px solid var(--color-accent);padding-bottom:2px">Portfolio</a>
+      <a href="https://www.linkedin.com/in/denisecorvini/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </header>
 
-      <div class="container">
-        <div class="row">
-          
-          <div class="col-12">
-            <nav class="main-nav">
-              <!-- ***** Logo Start ***** -->
-              <a href="index.html" class="logo">
-                <img src="assets/images/logo3.svg" alt="CORVI" />
-               
-              </a>
-              <div class="lengua">
-                <a href="/indexEN.html" class="button-lang">ENG</a>
-                
-                <a href="/index.html" class="button-lang">ESP</a>
-              </div>
-          
-              <!-- ***** Logo End ***** -->
-              <!-- ***** Menu Start ***** -->
-              <ul class="nav">
-                <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
-                <li class="scroll-to-section"><a href="#services">Servicios</a></li>
-                <li class="scroll-to-section"><a href="#courses">Modalidades</a></li>
-
-                <li class="scroll-to-section"><a href="#testimonials">Trabajamos con</a></li>
-                <li class="scroll-to-section"><a href="#contact-section">Contacto</a></li>
-              </ul>
-            
-            
-              
-              <a class="menu-trigger">
-                <span>Menu</span>
-              </a>
-              <!-- ***** Menu End ***** -->
-            </nav>
-            
-          </div>
-        </div>
+  <section class="hero-section" style="padding:72px 32px 40px;border-bottom:2px solid var(--color-divider)">
+    <div class="hero-grid" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:end">
+      <div>
+        <h1 style="margin:0;font-size:clamp(44px, 7vw, 104px);line-height:0.92;font-weight:800;letter-spacing:-0.03em;text-transform:uppercase">Denise<br>Corvini</h1>
       </div>
-    </header>
-    <!-- ***** Header Area End ***** -->
-
-    <!-- ***** Main Banner Area Start ***** -->
-    <section class="main-banner" id="top">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6 align-self-center">
-            <div class="header-text">
-              <h2>Buceando la <em>comunicación</em></h2>
-              <div class="main-button-gradient">
-                <div class="scroll-to-section"><a href="#contact-section">Contactanos</a></div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="right-image">
-              <img src="assets/images/banner-right-image.png" alt="" />
-            </div>
-          </div>
-        </div>
+      <div class="hero-tagline" style="padding-bottom:10px">
+        <p class="hero-intro">Brand Activations &amp; Influencer Marketing · Events Management end-to-end · Omnichannel Campaigns</p>
+        <p class="hero-experience">10+ years in PR, Communications &amp; Experiential Marketing</p>
       </div>
-    </section>
-    <!-- ***** Main Banner Area End ***** -->
+    </div>
+  </section>
 
-    <section class="services" id="services">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="section-heading">
-              <h4><em>Servicios</em></h4>
-              <h6>Consultoría de prensa y comunicación</h6>
-              
-            </div>
+  <section id="portfolio" style="padding:0">
+    <div class="portfolio-heading" style="display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding:22px 32px;border-bottom:2px solid var(--color-divider)">
+      <h2 style="margin:0;font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase">Portfolio — Selected Work</h2>
+      <nav class="portfolio-filters" aria-label="Filter by category">
+        <span class="portfolio-filters-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M3 6h18"/>
+            <path d="M7 12h10"/>
+            <path d="M10 18h4"/>
+          </svg>
+        </span>
+        <sc-for list="{{ categoryFilters }}" as="f">
+          <button type="button" class="portfolio-filter {{ f.activeClass }}" onClick="{{ f.onClick }}" aria-pressed="{{ f.isActive }}">{{ f.label }}</button>
+        </sc-for>
+      </nav>
+    </div>
+
+    <p class="portfolio-empty" style="display:{{ emptyDisplay }}">No projects in this category yet.</p>
+
+    <div class="portfolio-grid" style="display:{{ gridDisplay }};column-count:{{ columnCount }};background:var(--color-bg);border-bottom:2px solid var(--color-divider)">
+      <sc-for list="{{ filteredProjects }}" as="p" hint-placeholder-count="3">
+        <article class="project-card">
+          <div class="project-media" style="aspect-ratio:{{ p.ratio }}">
+            <p style="position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 45%, transparent)">{{ p.photoHint }}</p>
+            <img src="{{ p.photo }}" alt="{{ p.alt }}" loading="lazy" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            <p class="project-tags" style="margin:0;display:{{ keywordsDisplay }}">{{ p.keywordLine }}</p>
           </div>
-          <div class="col-lg-12">
-            <div class="owl-service-item owl-carousel">
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/ESTRATEGIA.png" alt="" />
-                  </div>
-                  <h4>ESTRATEGIA</h4>
-                  <p>Planificación de estrategias de comunicación anuales y por campañas.</p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/LIDERAZGO.png" alt="" />
-                  </div>
-                  <h4>LIDERAZGO</h4>
-                  <p>Coordinación de equipos y proyectos PR.</p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/REDACCION.png" alt="" />
-                  </div>
-                  <h4>REDACCIÓN</h4>
-                  <p>
-                    Materiales de comunicación, gacetillas de prensa, notas de opinión, entrevistas
-                    y más.
-                  </p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/POSICIONAMIENTO.png" alt="" />
-                  </div>
-                  <h4>POSICIONAMIENTO</h4>
-                  <p>Gestión de medios, difusión de comunicados y seguimiento de publicaciones.</p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/REPORTING.png" alt="" />
-                  </div>
-                  <h4>REPORTING</h4>
-                  <p>Análisis de hits y métricas.</p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/INFLUENCIADORES.png" alt="" />
-                  </div>
-                  <h4>INFLUENCIADORES</h4>
-                  <p>Acciones y activaciones en social media.</p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/MANEJO DE CRISIS.png" alt="" />
-                  </div>
-                  <h4>MANEJO DE CRISIS</h4>
-                  <p>Gestión de issues y crisis de comunicación.</p>
-                </div>
-              </div>
-              <div class="item">
-                <div class="service-item">
-                  <div class="icon">
-                    <img src="assets/images/EVENTOS.png" alt="" />
-                  </div>
-                  <h4>EVENTOS</h4>
-                  <p>
-                    Planificación de lanzamientos, relacionamiento con periodistas, entre otros.
-                  </p>
-                </div>
-              </div>
-            </div>
+          <div class="project-info">
+            <p class="project-client" style="margin:0 0 8px;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--color-accent-700)">{{ p.client }}</p>
+            <h3 class="project-title" style="margin:0;font-size:clamp(20px, 2.4vw, 30px);line-height:1.06;font-weight:800;letter-spacing:-0.02em;text-transform:uppercase;max-width:20ch">{{ p.title }}</h3>
           </div>
-        </div>
-      </div>
-    </section>
+        </article>
+      </sc-for>
+    </div>
+  </section>
 
-    <section class="our-courses" id="courses">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6 offset-lg-3">
-            <div class="section-heading">
-            
-              <h4>Modalidades 
-             
-            </div>
-          </div>
-          <div class="col-lg-12">
-            <div class="naccs">
-              <div class="tabs">
-                <div class="row">
-                  <div class="col-lg-3">
-                    <div class="menu">
-                      <div class="active gradient-border"> 
-                        <span id="agenciabtn">AGENCIAS</span>
-                    
-                      </div>
-                      <div class="gradient-border"><span id="agenciabtn2">SECTOR PÚBLICO </span></div>
-                      <div class="gradient-border"><span id="agenciabtn3">EMPRESAS, ONGS E INDIVIDUOS </span></div>
-                      <div class="gradient-border"><span id="agenciabtn4" > CAPACITACIONES </span></div>
-                    </div>
-                  </div>
-                  <div class="col-lg-9">
-                    <ul class="nacc">
-                      <span id="selectorEspecial"> </span>
-                      <li class="active">
-                        <div>
-                          <div class="left-image">
-                            <img src="assets/images/AGENCIAS.png" alt="" />
-                          </div>
-                         
-                          <div  class="right-content">
-                            <h4>AGENCIAS</h4>
-                            <p>
-                             Coordinación de equipos y cuentas de manera externa y remota.
-                             <br></br>
-                             Reestructuración de roles, capacitaciones, establecimiento de
-                              prioridades y entregables.
-                            </p>
-                          </div>
-                        </div>
-                      </li>
-                      <li>
-                        <div>
-                          <div class="left-image">
-                            <img src="assets/images/SECTOR PUBLICO.png" alt="" />
-                          </div>
-                          <div  class="right-content">
-                            <h4>SECTOR PÚBLICO</h4>
-                            <p>
-                             Gestión de asuntos públicos y relaciones con el gobierno.
-                             <br></br>
-                             Generación de contenidos a medida, armado de discursos, y manejo de redes de referentes.
-                            </p>
-                          </div>
-                        </div>
-                      </li>
-                      <li>
-                        <div>
-                          <div  class="left-image">
-                            <img src="assets/images/EMPRESAS.png" alt="" />
-                          </div>
-                          <div class="right-content">
-                            <h4>EMPRESAS, ONG & INDIVIDUOS</h4>
-                            <p>
-                              Planificación y ejecución integral de campañas con propósito y de notoriedad en medios de comunicación.
-<br></br>
-                           
-                              Producción de eventos llave en mano, moderación de charlas y podcasts. 
-                            </p>
-                          </div>
-                        </div>
-                      </li>
-                      <li>
-                        <div>
-                          <div  class="left-image">
-                            <img src="assets/images/CAPACITACIONES.png" alt="" />
-                          </div>
-                          <div class="right-content">
-                            <h4>CAPACITACIONES</h4>
-                            <p>
-                              “El detrás de escena de PR”: dirigido a quienes quieran comenzar su carrera profesional en el rubro o manejar sus propias comunicaciones. 
-                          
-                              Formación de voceros, talleres de vínculos con periodistas, cómo anticiparse a la crisis, y más.
-                            </p>
-                          </div>
-                        </div>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <footer id="contact" class="site-footer" style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr));gap:40px 48px;padding:56px 32px 72px">
+    <div>
+      <p style="margin:0 0 10px;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 55%, transparent)">Contact</p>
+      <a href="mailto:denisecorvinipr@gmail.com" style="font-size:clamp(20px,2.4vw,32px);font-weight:800;letter-spacing:-0.02em;word-break:break-word">denisecorvinipr@gmail.com</a>
+      <p style="margin:10px 0 0;font-size:15px;font-weight:600;letter-spacing:0.02em"><a href="https://wa.me/34667434727" target="_blank" rel="noopener" aria-label="Enviar un mensaje por WhatsApp a Denise Corvini">+34 667 43 47 27</a></p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;align-items:flex-start">
+      <a href="https://www.linkedin.com/in/denisecorvini/" target="_blank" rel="noopener">LinkedIn</a>
+      <span style="color:color-mix(in srgb, var(--color-text) 45%, transparent)">Barcelona, Spain</span>
+    </div>
+  </footer>
+</div>
 
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;columns&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[1,2,3],&quot;default&quot;:2,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Retícula&quot;},&quot;showKeywords&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Retícula&quot;}}">
+/* ─────────────────────────────────────────────────────────────
+   CONTENT LIVES IN  projects.json  (same folder) — edit it there.
+   Photos go in the  photos/  folder (or drag them onto a tile).
+   The list below is only the fallback used while projects.json loads
+   or if it can't be read; keep it in sync if you like.
+   ─────────────────────────────────────────────────────────────
+   Fields — one object per project (JSON).
+   · "slot"     → fixed id of the image slot. Never repeat it and never
+                  change it after uploading the photo (the upload is
+                  stored against this id). To upload: drag the file onto
+                  the tile, or click it to browse.
+   · "shape"    → "landscape" (4:3) · "portrait" (3:4) · "wide" (16:9)
+                  · "square" (1:1). You can also write a raw ratio
+                  like "5 / 7". Mixing shapes is what breaks the grid.
+   · "title"    → name shown centred on hover.
+   · "client"   → brand / client.   "year" → year.
+   · "category" → filter group (one per project). Used by the portfolio filters.
+   · "keywords" → SEO keywords, also the small line under the title.
+   Add or remove objects and the grid recomposes itself.
+   ───────────────────────────────────────────────────────────── */
+const PROJECTS = [
+  {
+    "slot": "project-01",
+    "shape": "portrait",
+    "title": "Launch Pop-up Store",
+    "client": "Client 01",
+    "year": "2026",
+    "category": "Brand Activation",
+    "keywords": ["pop-up store", "experiential retail", "product launch"]
+  },
+  {
+    "slot": "project-02",
+    "shape": "landscape",
+    "title": "Festival Brand Activation",
+    "client": "Client 02",
+    "year": "2025",
+    "category": "Brand Activation",
+    "keywords": ["brand activation", "festival", "sampling"]
+  },
+  {
+    "slot": "project-03",
+    "shape": "landscape",
+    "title": "Omnichannel 360 Campaign",
+    "client": "Client 03",
+    "year": "2025",
+    "category": "Campaigns",
+    "keywords": ["360 campaign", "omnichannel", "brand strategy"]
+  },
+  {
+    "slot": "project-04",
+    "shape": "portrait",
+    "title": "Influencer Marketing Programme",
+    "client": "Client 04",
+    "year": "2024",
+    "category": "Influencer",
+    "keywords": ["influencer marketing", "content creators", "PR"]
+  },
+  {
+    "slot": "project-05",
+    "shape": "wide",
+    "title": "Corporate Event End-to-End",
+    "client": "Client 05",
+    "year": "2023",
+    "category": "Events",
+    "keywords": ["events management", "corporate event", "production"]
+  },
+  {
+    "slot": "project-06",
+    "shape": "square",
+    "title": "Sports Sponsorship",
+    "client": "Client 06",
+    "year": "2022",
+    "category": "Sponsorship",
+    "keywords": ["sponsorship", "sports marketing", "brand activation"]
+  }
+];
 
+const SHAPES = { landscape: '4 / 3', portrait: '3 / 4', wide: '16 / 9', square: '1 / 1' };
 
-    <section class="testimonials" id="testimonials">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="section-heading">
-              <h4>Trabajamos con</h4>
-              <h6></h6>
-            </div>
-          </div>
-          <div class="col-lg-12">
-            <div class="owl-testimonials owl-carousel" style="position: relative; z-index: 5">
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/1_LOGO_-_DIA.png"alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/2-LOGO-DIPUTADOS.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img  src="assets/images/LOGOS_SITIO/3-LOGO-AMNISTIA.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/4-LOGO-EKOPARTY.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/5_LOGO_-_PERNOD_RICARD.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/6_LOGO_-_MASERATI.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/7_LOGO_-_FREELANCER.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/8_LOGO_-_EVENTBRITE-.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/9-LOGO-BIC.png" alt="" />
-              </div>
+function packColumns(projects, cols) {
+  if (!projects.length) return [];
+  const n = Math.max(1, Math.min(cols, projects.length));
+  const buckets = Array.from({ length: n }, () => ({ items: [], h: 0 }));
+  projects.forEach(p => {
+    const [w, hh] = String(p.ratio).split('/').map(n => parseFloat(n) || 1);
+    const target = buckets.reduce((a, b) => (b.h < a.h ? b : a));
+    target.items.push(p);
+    target.h += hh / w;
+  });
+  return buckets.map((b, i) => ({
+    items: b.items,
+    rule: i < n - 1 ? '2px solid var(--color-divider)' : 'none'
+  }));
+}
 
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/10_LOGO_-_THE_FORK.png" alt="" />
-              </div>
-              <div class="item">
-               
-                <img src="assets/images/LOGOS_SITIO/11-LOGO-PULPOU.png" alt="" />
-              </div>
-              
-               
-             
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+function uniqueCategories(projects) {
+  const seen = new Set();
+  const out = [];
+  projects.forEach(p => {
+    const c = (p.category || '').trim();
+    if (c && !seen.has(c)) {
+      seen.add(c);
+      out.push(c);
+    }
+  });
+  return out;
+}
 
-    <section class="contact-us" id="contact-section">
-      <div class="container"> 
-       
-        <h4>Hablemos sobre tu proyecto &#128172</h4>
-        <a href="mailto:corvi.agencia@gmail.com">
-        <h6>corvi.agencia@gmail.com</h6>
-        
-        </a>
-        <div class="row">
-          <div class="col-lg-12">
-       
-            <ul class="social-icons">
-              
-              <li>
-                <a target="_blank"href="https://www.instagram.com/corviagencia/"><i class="fa fa-instagram fa-2x"></i></a>
-              </li>
-              <li>
-                <a  target="_blank" href="https://twitter.com/corviagencia"><i class="fa fa-twitter fa-2x"></i></a>
-              </li>
-              <li>
-                <a target="_blank" href="https://www.linkedin.com/company/corviagencia"><i class="fa fa-linkedin fa-2x"></i></a>
-              </li>
-              
-            </ul>
+class Component extends DCLogic {
+  state = { data: null, category: 'all' };
+  componentDidMount() {
+    fetch('./projects.json', { cache: 'no-store' })
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => {
+        const list = Array.isArray(j) ? j : j && j.projects;
+        if (Array.isArray(list) && list.length) this.setState({ data: list });
+      })
+      .catch(() => {});
+  }
+  renderVals() {
+    const cols = this.props.columns ?? 2;
+    const activeCategory = this.state.category || 'all';
+    const projects = (this.state.data || PROJECTS).map((p, i) => ({
+      ...p,
+      slot: p.slot || 'proyecto-' + String(i + 1).padStart(2, '0'),
+      keywordLine: (p.keywords || []).join(' · '),
+      ratio: SHAPES[p.shape] || p.shape || '4 / 3',
+      photo: p.photo || 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
+      photoHint: 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
+      alt: [p.title, p.client].filter(Boolean).join(' — ') + ' · ' + (p.keywords || []).join(', '),
+      onLoad: e => { e.currentTarget.style.opacity = '1'; },
+      onError: e => { e.currentTarget.style.opacity = '0'; }
+    }));
+    const categories = uniqueCategories(projects);
+    const filtered = activeCategory === 'all'
+      ? projects
+      : projects.filter(p => p.category === activeCategory);
+    const filteredProjects = packColumns(filtered, cols).flatMap(col => col.items);
+    const categoryFilters = [
+      {
+        label: 'All',
+        isActive: activeCategory === 'all',
+        activeClass: activeCategory === 'all' ? 'is-active' : '',
+        onClick: () => this.setState({ category: 'all' })
+      },
+      ...categories.map(c => ({
+        label: c,
+        isActive: activeCategory === c,
+        activeClass: activeCategory === c ? 'is-active' : '',
+        onClick: () => this.setState({ category: c })
+      }))
+    ];
+    const hasResults = filtered.length > 0;
+    return {
+      projects,
+      categoryFilters,
+      filteredProjects,
+      columnCount: cols,
+      keywordsDisplay: (this.props.showKeywords ?? true) ? 'block' : 'none',
+      gridDisplay: hasResults ? 'block' : 'none',
+      emptyDisplay: hasResults ? 'none' : 'block'
+    };
+  }
+}
 
-            <h5>Argentina | España <h5>
-          </div>
-          
-          <div class="col-lg-12">
-            <p class="copyright">
-              Copyright © 2022 Corvi , Ltd. All Rights Reserved.
-
-              <br />Design:
-              <a rel="sponsored" href="" target="_blank">MT</a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Scripts -->
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
-
-    <script src="assets/js/isotope.min.js"></script>
-    <script src="assets/js/owl-carousel.js"></script>
-    <script src="assets/js/lightbox.js"></script>
-    <script src="assets/js/tabs.js"></script>
-    <script src="assets/js/video.js"></script>
-    <script src="assets/js/slick-slider.js"></script>
-    <script src="assets/js/custom.js"></script>
-    <script>
-      //according to loftblog tut
-      $(".nav li:first").addClass("active");
-
-      var showSection = function showSection(section, isAnimate) {
-        var direction = section.replace(/#/, ""),
-          reqSection = $(".section").filter('[data-section="' + direction + '"]'),
-          reqSectionPos = reqSection.offset().top - 0;
-
-        if (isAnimate) {
-          $("body, html").animate(
-            {
-              scrollTop: reqSectionPos,
-            },
-            800
-          );
-        } else {
-          $("body, html").scrollTop(reqSectionPos);
-        }
-      };
-
-      var checkSection = function checkSection() {
-        $(".section").each(function () {
-          var $this = $(this),
-            topEdge = $this.offset().top - 80,
-            bottomEdge = topEdge + $this.height(),
-            wScroll = $(window).scrollTop();
-          if (topEdge < wScroll && bottomEdge > wScroll) {
-            var currentId = $this.data("section"),
-              reqLink = $("a").filter("[href*=\\#" + currentId + "]");
-            reqLink.closest("li").addClass("active").siblings().removeClass("active");
-          }
-        });
-      };
-
-      $(".main-menu, .responsive-menu, .scroll-to-section").on("click", "a", function (e) {
-        e.preventDefault();
-        showSection($(this).attr("href"), true);
-      });
-
-      $(window).scroll(function () {
-        checkSection();
-      });
-    </script>
-  </body>
+</script>
+</body>
 </html>
