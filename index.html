@@ -10,6 +10,17 @@
 <helmet>
 <title>Denise Corvini — Brand Activation Manager | Portfolio</title>
 <meta name="description" content="Portfolio de Denise Corvini, Brand Activation Manager: activaciones de marca, eventos experienciales, retail marketing, sampling, patrocinios y campañas 360.">
+<meta property="og:title" content="Denise Corvini — Brand Activation Manager">
+<meta property="og:description" content="Portfolio de Denise Corvini, Brand Activation Manager: activaciones de marca, eventos experienciales, retail marketing, sampling, patrocinios y campañas 360.">
+<meta property="og:image" content="https://denisecorvini.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://denisecorvini.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Denise Corvini — Brand Activation Manager">
+<meta name="twitter:description" content="Portfolio de Denise Corvini, Brand Activation Manager: activaciones de marca, eventos experienciales, retail marketing, sampling, patrocinios y campañas 360.">
+<meta name="twitter:image" content="https://denisecorvini.github.io/og-image.jpg">
 <link rel="icon" href="logo/logo.png" type="image/png">
 <link rel="apple-touch-icon" href="logo/logo.png">
 <link rel="stylesheet" href="_ds/modernist-a2c1662d-119f-4aab-b8db-374dc58dff87/styles.css">
@@ -295,7 +306,7 @@
   <section class="hero-section" style="padding:72px 32px 40px;border-bottom:2px solid var(--color-divider)">
     <div class="hero-grid" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:end">
       <div>
-        <h1 style="margin:0;font-size:clamp(44px, 7vw, 104px);line-height:0.92;font-weight:800;letter-spacing:-0.03em;text-transform:uppercase">Denise<br>Corvini</h1>
+        <h1 style="margin:0;font-size:clamp(44px, 7vw, 104px);line-height:0.92;font-weight:800;letter-spacing:-0.03em;text-transform:uppercase"><span style="display:block">Denise</span><span style="display:block">Corvini</span></h1>
       </div>
       <div class="hero-tagline" style="padding-bottom:10px">
         <p class="hero-intro">Brand Activations &amp; Influencer Marketing · Events Management end-to-end · Omnichannel Campaigns</p>
@@ -330,7 +341,7 @@
             <article class="project-card">
               <div class="project-media" style="aspect-ratio:{{ p.ratio }}">
                 <p style="position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 45%, transparent)">{{ p.photoHint }}</p>
-                <img src="{{ p.photo }}" alt="{{ p.alt }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ p.objectPosition }};display:block">
+                <img src="{{ p.photo }}" alt="{{ p.title }} — {{ p.client }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ p.objectPosition }};display:block">
                 <p class="project-tags" style="margin:0;display:{{ keywordsDisplay }}">{{ p.keywordLine }}</p>
               </div>
               <div class="project-info">
@@ -530,7 +541,6 @@ class Component extends DCLogic {
       ratio: SHAPES[p.shape] || p.shape || '4 / 3',
       photo: p.photo || 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
       photoHint: 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
-      alt: [p.title, p.client].filter(Boolean).join(' — ') + ' · ' + (p.keywords || []).join(', '),
       loading: i === 0 ? 'eager' : 'lazy',
       fetchPriority: i === 0 ? 'high' : 'auto',
       objectPosition: p.objectPosition || 'center center',
