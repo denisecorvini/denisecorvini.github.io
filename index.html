@@ -82,7 +82,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 14px;
     padding: 20px;
     min-height: 64px;
     background: var(--color-bg);
@@ -95,19 +95,20 @@
     color: var(--color-accent-700);
   }
   .portfolio-gap-fill-cta {
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.16em;
+    font-size: clamp(18px, 2vw, 26px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
     text-transform: uppercase;
+    line-height: 1.05;
   }
   .portfolio-gap-logo {
-    height: 14px;
+    height: 22px;
     width: auto;
-    opacity: 0.28;
+    opacity: 0.38;
     transition: opacity 180ms ease;
   }
   .portfolio-gap-fill:hover .portfolio-gap-logo {
-    opacity: 0.5;
+    opacity: 0.55;
   }
   .project-media {
     position: relative;
