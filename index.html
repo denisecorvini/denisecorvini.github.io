@@ -60,49 +60,7 @@
     text-wrap: pretty;
   }
   .portfolio-grid {
-    display: grid;
-    gap: 2px;
-    background: var(--color-bg);
-  }
-  .portfolio-column {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    min-width: 0;
-  }
-  .portfolio-fill {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-end;
-    gap: 10px;
-    padding: 28px 24px 32px;
-    flex: 1;
-    min-height: 120px;
-    background: var(--color-bg);
-    border-top: 2px solid var(--color-divider);
-    text-decoration: none;
-    color: var(--color-text);
-    transition: color 180ms ease, background 180ms ease;
-  }
-  .portfolio-fill:hover {
-    color: var(--color-accent-700);
-    background: color-mix(in srgb, var(--color-accent-200) 35%, var(--color-bg));
-  }
-  .portfolio-fill-label {
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--color-text) 55%, transparent);
-  }
-  .portfolio-fill-cta {
-    font-size: clamp(18px, 2vw, 24px);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-    text-transform: uppercase;
-    max-width: 16ch;
+    column-gap: 2px;
   }
   .project-card {
     break-inside: avoid;
@@ -233,8 +191,7 @@
       line-height: 1.55;
     }
     .hero-tagline { padding-bottom: 0 !important; }
-    .portfolio-grid { grid-template-columns: 1fr !important; }
-    .portfolio-fill { min-height: 96px; padding: 24px 20px 28px; }
+    .portfolio-grid { column-count: 1 !important; }
     .portfolio-heading { padding: 18px 20px !important; }
     .portfolio-filters { gap: 12px 16px; width: 100%; }
     .portfolio-filter { font-size: 10px; }
@@ -308,31 +265,19 @@
 
     <p class="portfolio-empty" style="display:{{ emptyDisplay }}">No projects in this category yet.</p>
 
-    <div class="portfolio-grid" style="display:{{ gridDisplay }};grid-template-columns:repeat({{ columnCount }}, minmax(0, 1fr));border-bottom:2px solid var(--color-divider)">
-      <sc-for list="{{ gridColumns }}" as="col">
-        <div class="portfolio-column">
-          <sc-for list="{{ col.items }}" as="p">
-            <sc-if value="{{ p.isFill }}">
-              <a class="portfolio-fill" href="#contact">
-                <span class="portfolio-fill-label">More projects &amp; collaborations</span>
-                <span class="portfolio-fill-cta">Let's work together →</span>
-              </a>
-            </sc-if>
-            <sc-if value="{{ p.showCard }}">
-              <article class="project-card">
-                <div class="project-media" style="aspect-ratio:{{ p.ratio }}">
-                  <p style="position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 45%, transparent)">{{ p.photoHint }}</p>
-                  <img src="{{ p.photo }}" alt="{{ p.alt }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
-                  <p class="project-tags" style="margin:0;display:{{ keywordsDisplay }}">{{ p.keywordLine }}</p>
-                </div>
-                <div class="project-info">
-                  <p class="project-client" style="margin:0 0 8px;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--color-accent-700)">{{ p.client }}</p>
-                  <h3 class="project-title" style="margin:0;font-size:clamp(20px, 2.4vw, 30px);line-height:1.06;font-weight:800;letter-spacing:-0.02em;text-transform:uppercase;max-width:20ch">{{ p.title }}</h3>
-                </div>
-              </article>
-            </sc-if>
-          </sc-for>
-        </div>
+    <div class="portfolio-grid" style="display:{{ gridDisplay }};column-count:{{ columnCount }};background:var(--color-bg);border-bottom:2px solid var(--color-divider)">
+      <sc-for list="{{ filteredProjects }}" as="p" hint-placeholder-count="3">
+        <article class="project-card">
+          <div class="project-media" style="aspect-ratio:{{ p.ratio }}">
+            <p style="position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 45%, transparent)">{{ p.photoHint }}</p>
+            <img src="{{ p.photo }}" alt="{{ p.alt }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            <p class="project-tags" style="margin:0;display:{{ keywordsDisplay }}">{{ p.keywordLine }}</p>
+          </div>
+          <div class="project-info">
+            <p class="project-client" style="margin:0 0 8px;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--color-accent-700)">{{ p.client }}</p>
+            <h3 class="project-title" style="margin:0;font-size:clamp(20px, 2.4vw, 30px);line-height:1.06;font-weight:800;letter-spacing:-0.02em;text-transform:uppercase;max-width:20ch">{{ p.title }}</h3>
+          </div>
+        </article>
       </sc-for>
     </div>
   </section>
@@ -449,31 +394,20 @@ const PROJECTS = [
 
 const SHAPES = { landscape: '4 / 3', portrait: '3 / 4', wide: '16 / 9', square: '1 / 1' };
 
-const INFO_BLOCK_RATIO = 0.22;
-
-function cardHeight(p) {
-  const [w, h] = String(p.ratio).split('/').map(n => parseFloat(n) || 1);
-  return (h / w) + INFO_BLOCK_RATIO;
-}
-
 function packColumns(projects, cols) {
   if (!projects.length) return [];
   const n = Math.max(1, Math.min(cols, projects.length));
   const buckets = Array.from({ length: n }, () => ({ items: [], h: 0 }));
   projects.forEach(p => {
+    const [w, hh] = String(p.ratio).split('/').map(n => parseFloat(n) || 1);
     const target = buckets.reduce((a, b) => (b.h < a.h ? b : a));
     target.items.push(p);
-    target.h += cardHeight(p);
+    target.h += hh / w;
   });
-  if (n > 1 && projects.length > 2) {
-    const maxH = Math.max(...buckets.map(b => b.h));
-    const shortest = buckets.reduce((a, b) => (b.h < a.h ? b : a));
-    if (maxH - shortest.h > 0.12) {
-      shortest.items.push({ isFill: true, showCard: false });
-      shortest.h += 0.35;
-    }
-  }
-  return buckets;
+  return buckets.map((b, i) => ({
+    items: b.items,
+    rule: i < n - 1 ? '2px solid var(--color-divider)' : 'none'
+  }));
 }
 
 function uniqueCategories(projects) {
@@ -513,8 +447,6 @@ class Component extends DCLogic {
       alt: [p.title, p.client].filter(Boolean).join(' — ') + ' · ' + (p.keywords || []).join(', '),
       loading: i === 0 ? 'eager' : 'lazy',
       fetchPriority: i === 0 ? 'high' : 'auto',
-      showCard: true,
-      isFill: false,
       onLoad: e => { e.currentTarget.style.opacity = '1'; },
       onError: e => { e.currentTarget.style.opacity = '0'; }
     }));
@@ -522,7 +454,7 @@ class Component extends DCLogic {
     const filtered = activeCategory === 'all'
       ? projects
       : projects.filter(p => p.category === activeCategory);
-    const gridColumns = packColumns(filtered, cols);
+    const filteredProjects = packColumns(filtered, cols).flatMap(col => col.items);
     const categoryFilters = [
       {
         label: 'All',
@@ -541,7 +473,7 @@ class Component extends DCLogic {
     return {
       projects,
       categoryFilters,
-      gridColumns,
+      filteredProjects,
       columnCount: cols,
       keywordsDisplay: (this.props.showKeywords ?? true) ? 'block' : 'none',
       gridDisplay: hasResults ? 'block' : 'none',
