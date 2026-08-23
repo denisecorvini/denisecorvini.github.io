@@ -80,39 +80,34 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-end;
-    gap: 12px;
-    padding: 24px 28px 28px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
     min-height: 64px;
-    background: color-mix(in srgb, var(--color-neutral-200) 45%, var(--color-bg));
+    background: var(--color-bg);
     border-top: 2px solid var(--color-divider);
     text-decoration: none;
-    color: var(--color-text);
-    transition: color 180ms ease, background 180ms ease;
+    color: color-mix(in srgb, var(--color-text) 55%, transparent);
+    transition: color 180ms ease;
   }
   .portfolio-gap-fill:hover {
     color: var(--color-accent-700);
-    background: color-mix(in srgb, var(--color-accent-200) 30%, var(--color-bg));
-  }
-  .portfolio-gap-fill-label {
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--color-text) 50%, transparent);
   }
   .portfolio-gap-fill-cta {
-    font-size: clamp(16px, 1.8vw, 22px);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
   }
   .portfolio-gap-logo {
-    height: 18px;
+    height: 14px;
     width: auto;
-    opacity: 0.45;
+    opacity: 0.28;
+    transition: opacity 180ms ease;
+  }
+  .portfolio-gap-fill:hover .portfolio-gap-logo {
+    opacity: 0.5;
   }
   .project-media {
     position: relative;
@@ -332,9 +327,8 @@
           </sc-for>
           <sc-if value="{{ col.hasGapFill }}">
             <a class="portfolio-gap-fill" href="#contact" aria-label="Contact Denise Corvini">
+              <span class="portfolio-gap-fill-cta">Let's talk</span>
               <img class="portfolio-gap-logo" src="logo/logo.png" alt="">
-              <span class="portfolio-gap-fill-label">Collaborations</span>
-              <span class="portfolio-gap-fill-cta">Let's talk →</span>
             </a>
           </sc-if>
         </div>
