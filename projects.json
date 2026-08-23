@@ -20,10 +20,8 @@
       "keywords": [
         "brand activation",
         "experiential marketing",
-        "event production",
         "influencer marketing",
-        "community engagement",
-        "product testing"
+        "community engagement"
       ]
     },
     {
@@ -32,12 +30,11 @@
       "shape": "landscape",
       "title": "Sportstyle Campaigns",
       "client": "PUMA",
-      "category": "Influencer",
+      "category": "Influencer Marketing",
       "keywords": [
         "influencer marketing",
         "product seeding",
         "campaign management",
-        "events",
         "content creation"
       ]
     },
@@ -47,10 +44,9 @@
       "shape": "landscape",
       "title": "PUMA x HYROX",
       "client": "PUMA",
-      "category": "Influencer",
+      "category": "Influencer Marketing",
       "keywords": [
         "influencer marketing",
-        "product seeding",
         "brand partnerships",
         "event activation"
       ]
@@ -61,12 +57,10 @@
       "shape": "landscape",
       "title": "PR & Branded Content",
       "client": "PUMA",
-      "category": "Campaigns",
+      "category": "PR",
       "keywords": [
         "PR strategy",
-        "branded content",
-        "media relations",
-        "brand storytelling"
+        "branded content & storytelling"
       ]
     },
     {
@@ -75,12 +69,10 @@
       "shape": "wide",
       "title": "Paris Flagship",
       "client": "CYBEX",
-      "category": "Events",
+      "category": "Brand Activation",
       "keywords": [
         "press trip",
         "brand activation",
-        "PR",
-        "media relations",
         "event management"
       ]
     },
@@ -94,9 +86,7 @@
       "keywords": [
         "brand activation",
         "experiential marketing",
-        "event strategy",
-        "influencer marketing",
-        "PR"
+        "event strategy"
       ]
     },
     {
@@ -109,8 +99,7 @@
       "keywords": [
         "brand activation",
         "experiential marketing",
-        "event production",
-        "PR"
+        "event production"
       ]
     },
     {
@@ -119,12 +108,10 @@
       "shape": "landscape",
       "title": "Flagship Store Launch",
       "client": "Maserati",
-      "category": "Events",
+      "category": "PR",
       "keywords": [
-        "event production",
-        "brand activation",
         "PR",
-        "media relations"
+        "brand activation"
       ]
     }
   ]
