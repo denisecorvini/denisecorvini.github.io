@@ -7,7 +7,8 @@
     "title  : project name shown centred on hover.",
     "client : client name shown above the title on hover.",
     "category: filter group (e.g. Brand Activation, Events, Influencer). One per project.",
-    "keywords: SEO keywords, also the small line under the title on hover and the image alt text."
+    "tags   : up to 2 short labels shown on the photo overlay.",
+    "keywords: full SEO list for image alt text (not shown on the overlay)."
   ],
   "projects": [
     {
@@ -17,6 +18,7 @@
       "title": "Run House Barcelona",
       "client": "PUMA",
       "category": "Brand Activation",
+      "tags": ["pop-up store", "run community"],
       "keywords": [
         "brand activation",
         "experiential marketing",
@@ -33,6 +35,7 @@
       "title": "Sportstyle Campaigns",
       "client": "PUMA",
       "category": "Influencer",
+      "tags": ["product seeding", "sportstyle"],
       "keywords": [
         "influencer marketing",
         "product seeding",
@@ -48,6 +51,7 @@
       "title": "PUMA x HYROX",
       "client": "PUMA",
       "category": "Influencer",
+      "tags": ["HYROX", "partnerships"],
       "keywords": [
         "influencer marketing",
         "product seeding",
@@ -62,6 +66,7 @@
       "title": "PR & Branded Content",
       "client": "PUMA",
       "category": "Campaigns",
+      "tags": ["branded content", "media relations"],
       "keywords": [
         "PR strategy",
         "branded content",
@@ -76,6 +81,7 @@
       "title": "Paris Flagship",
       "client": "CYBEX",
       "category": "Events",
+      "tags": ["press trip", "flagship opening"],
       "keywords": [
         "press trip",
         "brand activation",
@@ -91,6 +97,7 @@
       "title": "Paraíso Fernetista",
       "client": "Fratelli Branca",
       "category": "Brand Activation",
+      "tags": ["experiential", "festival activation"],
       "keywords": [
         "brand activation",
         "experiential marketing",
@@ -106,6 +113,7 @@
       "title": "Beefeater at UK Embassy",
       "client": "Pernod Ricard",
       "category": "Brand Activation",
+      "tags": ["embassy event", "spirits"],
       "keywords": [
         "brand activation",
         "experiential marketing",
@@ -120,6 +128,7 @@
       "title": "Flagship Store Launch",
       "client": "Maserati",
       "category": "Events",
+      "tags": ["flagship launch", "luxury retail"],
       "keywords": [
         "event production",
         "brand activation",

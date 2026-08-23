@@ -389,9 +389,15 @@
    · "title"    → name shown centred on hover.
    · "client"   → brand / client.   "year" → year.
    · "category" → filter group (one per project). Used by the portfolio filters.
-   · "keywords" → SEO keywords, also the small line under the title.
+   · "tags"     → up to 2 short labels shown on the photo overlay.
+   · "keywords" → full SEO list for image alt text (not shown on overlay).
    Add or remove objects and the grid recomposes itself.
    ───────────────────────────────────────────────────────────── */
+function overlayTags(p) {
+  if (Array.isArray(p.tags) && p.tags.length) return p.tags.slice(0, 2);
+  return (p.keywords || []).slice(0, 2);
+}
+
 const PROJECTS = [
   {
     "slot": "project-01",
@@ -400,6 +406,7 @@ const PROJECTS = [
     "title": "Run House Barcelona",
     "client": "PUMA",
     "category": "Brand Activation",
+    "tags": ["pop-up store", "run community"],
     "keywords": ["brand activation", "experiential marketing", "event production", "influencer marketing", "community engagement", "product testing"]
   },
   {
@@ -409,6 +416,7 @@ const PROJECTS = [
     "title": "Sportstyle Campaigns",
     "client": "PUMA",
     "category": "Influencer",
+    "tags": ["product seeding", "sportstyle"],
     "keywords": ["influencer marketing", "product seeding", "campaign management", "events", "content creation"]
   },
   {
@@ -418,6 +426,7 @@ const PROJECTS = [
     "title": "PUMA x HYROX",
     "client": "PUMA",
     "category": "Influencer",
+    "tags": ["HYROX", "partnerships"],
     "keywords": ["influencer marketing", "product seeding", "brand partnerships", "event activation"]
   },
   {
@@ -427,6 +436,7 @@ const PROJECTS = [
     "title": "PR & Branded Content",
     "client": "PUMA",
     "category": "Campaigns",
+    "tags": ["branded content", "media relations"],
     "keywords": ["PR strategy", "branded content", "media relations", "brand storytelling"]
   },
   {
@@ -436,6 +446,7 @@ const PROJECTS = [
     "title": "Paris Flagship",
     "client": "CYBEX",
     "category": "Events",
+    "tags": ["press trip", "flagship opening"],
     "keywords": ["press trip", "brand activation", "PR", "media relations", "event management"]
   },
   {
@@ -445,6 +456,7 @@ const PROJECTS = [
     "title": "Paraíso Fernetista",
     "client": "Fratelli Branca",
     "category": "Brand Activation",
+    "tags": ["experiential", "festival activation"],
     "keywords": ["brand activation", "experiential marketing", "event strategy", "influencer marketing", "PR"]
   },
   {
@@ -454,6 +466,7 @@ const PROJECTS = [
     "title": "Beefeater at UK Embassy",
     "client": "Pernod Ricard",
     "category": "Brand Activation",
+    "tags": ["embassy event", "spirits"],
     "keywords": ["brand activation", "experiential marketing", "event production", "PR"]
   },
   {
@@ -463,6 +476,7 @@ const PROJECTS = [
     "title": "Flagship Store Launch",
     "client": "Maserati",
     "category": "Events",
+    "tags": ["flagship launch", "luxury retail"],
     "keywords": ["event production", "brand activation", "PR", "media relations"]
   }
 ];
@@ -526,7 +540,7 @@ class Component extends DCLogic {
     const projects = (this.state.data || PROJECTS).map((p, i) => ({
       ...p,
       slot: p.slot || 'proyecto-' + String(i + 1).padStart(2, '0'),
-      keywordLine: (p.keywords || []).join(' · '),
+      keywordLine: overlayTags(p).join(' · '),
       ratio: SHAPES[p.shape] || p.shape || '4 / 3',
       photo: p.photo || 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
       photoHint: 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
