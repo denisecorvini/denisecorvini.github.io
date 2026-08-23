@@ -14,91 +14,117 @@
       "slot": "project-01",
       "photo": "photos/project-01.jpg",
       "shape": "portrait",
-      "title": "Launch Pop-up Store",
-      "client": "Client Pumardo",
+      "title": "Run House Barcelona",
+      "client": "PUMA",
       "category": "Brand Activation",
       "keywords": [
-        "pop-up store",
-        "experiential retail",
-        "product launch"
+        "brand activation",
+        "experiential marketing",
+        "event production",
+        "influencer marketing",
+        "community engagement",
+        "product testing"
       ]
     },
     {
       "slot": "project-02",
       "photo": "photos/project-02.jpg",
       "shape": "landscape",
-      "title": "Festival Brand Activation",
-      "client": "Client 02",
-      "category": "Brand Activation",
+      "title": "Sportstyle Campaigns",
+      "client": "PUMA",
+      "category": "Influencer",
       "keywords": [
-        "brand activation",
-        "festival",
-        "sampling"
+        "influencer marketing",
+        "product seeding",
+        "campaign management",
+        "events",
+        "content creation"
       ]
     },
     {
       "slot": "project-03",
       "photo": "photos/project-03.jpg",
       "shape": "landscape",
-      "title": "Omnichannel 360 Campaign",
-      "client": "Client 03",
-      "category": "Campaigns",
+      "title": "PUMA x HYROX",
+      "client": "PUMA",
+      "category": "Influencer",
       "keywords": [
-        "360 campaign",
-        "omnichannel",
-        "brand strategy"
+        "influencer marketing",
+        "product seeding",
+        "brand partnerships",
+        "event activation"
       ]
     },
     {
       "slot": "project-04",
       "photo": "photos/project-04.jpg",
-      "shape": "portrait",
-      "title": "Influencer Marketing Programme",
-      "client": "Client 04",
-      "category": "Influencer",
+      "shape": "landscape",
+      "title": "PR & Branded Content",
+      "client": "PUMA",
+      "category": "Campaigns",
       "keywords": [
-        "influencer marketing",
-        "content creators",
-        "PR"
+        "PR strategy",
+        "branded content",
+        "media relations",
+        "brand storytelling"
       ]
     },
     {
       "slot": "project-05",
       "photo": "photos/project-05.jpg",
       "shape": "wide",
-      "title": "Corporate Event End-to-End",
-      "client": "Client 05",
+      "title": "Paris Flagship",
+      "client": "CYBEX",
       "category": "Events",
       "keywords": [
-        "events management",
-        "corporate event",
-        "production"
+        "press trip",
+        "brand activation",
+        "PR",
+        "media relations",
+        "event management"
       ]
     },
     {
       "slot": "project-06",
       "photo": "photos/project-06.jpg",
-      "shape": "square",
-      "title": "Sports Sponsorship",
-      "client": "Client 06",
-      "category": "Sponsorship",
+      "shape": "portrait",
+      "title": "Paraíso Fernetista",
+      "client": "Fratelli Branca",
+      "category": "Brand Activation",
       "keywords": [
-        "sponsorship",
-        "sports marketing",
-        "brand activation"
+        "brand activation",
+        "experiential marketing",
+        "event strategy",
+        "influencer marketing",
+        "PR"
       ]
     },
     {
       "slot": "project-07",
       "photo": "photos/project-07.jpg",
-      "shape": "square",
-      "title": "Sports Sponsorship",
-      "client": "Client 07",
-      "category": "Sponsorship",
+      "shape": "landscape",
+      "title": "Beefeater at UK Embassy",
+      "client": "Pernod Ricard",
+      "category": "Brand Activation",
       "keywords": [
-        "sponsorship",
-        "sports marketing",
-        "brand activation"
+        "brand activation",
+        "experiential marketing",
+        "event production",
+        "PR"
+      ]
+    },
+    {
+      "slot": "project-08",
+      "photo": "photos/project-08.jpg",
+      "shape": "landscape",
+      "title": "Flagship Store Launch",
+      "client": "Maserati",
+      "category": "Events",
+      "keywords": [
+        "event production",
+        "brand activation",
+        "PR",
+        "media relations"
       ]
     }
   ]
