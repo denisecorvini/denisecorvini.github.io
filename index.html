@@ -101,6 +101,9 @@
     text-transform: uppercase;
     line-height: 1.05;
   }
+  .portfolio-gap-fill--mobile {
+    display: none;
+  }
   .portfolio-gap-logo {
     height: 22px;
     width: auto;
@@ -236,7 +239,13 @@
     }
     .hero-tagline { padding-bottom: 0 !important; }
     .portfolio-grid { grid-template-columns: 1fr !important; }
-    .portfolio-gap-fill { display: none; }
+    .portfolio-column .portfolio-gap-fill { display: none; }
+    .portfolio-gap-fill--mobile {
+      display: flex;
+      flex: none;
+      min-height: 120px;
+      padding: 32px 20px;
+    }
     .portfolio-heading { padding: 18px 20px !important; }
     .portfolio-filters { gap: 12px 16px; width: 100%; }
     .portfolio-filter { font-size: 10px; }
@@ -335,6 +344,13 @@
         </div>
       </sc-for>
     </div>
+
+    <sc-if value="{{ mobileGapFill }}">
+      <a class="portfolio-gap-fill portfolio-gap-fill--mobile" href="#contact" aria-label="Contact Denise Corvini">
+        <span class="portfolio-gap-fill-cta">Let's talk</span>
+        <img class="portfolio-gap-logo" src="logo/logo.png" alt="">
+      </a>
+    </sc-if>
   </section>
 
   <footer id="contact" class="site-footer" style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr));gap:40px 48px;padding:56px 32px 72px">
@@ -541,6 +557,7 @@ class Component extends DCLogic {
       projects,
       categoryFilters,
       gridColumns,
+      mobileGapFill: hasResults,
       columnCount: cols,
       keywordsDisplay: (this.props.showKeywords ?? true) ? 'block' : 'none',
       gridDisplay: hasResults ? 'grid' : 'none',
