@@ -341,7 +341,7 @@
             <article class="project-card">
               <div class="project-media" style="aspect-ratio:{{ p.ratio }}">
                 <p style="position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:color-mix(in srgb, var(--color-text) 45%, transparent)">{{ p.photoHint }}</p>
-                <img src="{{ p.photo }}" alt="{{ p.title }} — {{ p.client }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ p.objectPosition }};display:block">
+                <img src="{{ p.photo }}" alt="{{ p.imgAlt }}" loading="{{ p.loading }}" fetchpriority="{{ p.fetchPriority }}" decoding="async" onLoad="{{ p.onLoad }}" onError="{{ p.onError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{{ p.objectPosition }};display:block">
                 <p class="project-tags" style="margin:0;display:{{ keywordsDisplay }}">{{ p.keywordLine }}</p>
               </div>
               <div class="project-info">
@@ -538,6 +538,7 @@ class Component extends DCLogic {
       ...p,
       slot: p.slot || 'proyecto-' + String(i + 1).padStart(2, '0'),
       keywordLine: (p.keywords || []).join(' · '),
+      imgAlt: [p.title, p.client].filter(Boolean).join(' — '),
       ratio: SHAPES[p.shape] || p.shape || '4 / 3',
       photo: p.photo || 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
       photoHint: 'photos/' + (p.slot || 'project-' + (i + 1)) + '.jpg',
